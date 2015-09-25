@@ -34,13 +34,26 @@ http://www.troyhunt.com/2015/01/automating-web-hosting-creation-in.html
 ` <br/>
 
 ##  SQL Script Setup
-1. Create a folder dbscripts in your AzureWebSite Web App Project created in Web Application Setup.
+1. Create a folder dbscripts in your AzurePublishWebsite Web App Project created in Web Application Setup.
 2. Drop dbscript1.sql file from the Repository into the folder.
 
+## Build Setup
+1. Clone the Repository at C:\Projects\AzurePublishWebsite\build folder.
+
 ## Jenkins Setup
-Follow the instructions at Jenkins-ci.org.
-You will need Subversion Plugin installed
-Create a Jenkins Build with a String Parameter.
+* Follow the instructions at Jenkins-ci.org.
+* You will need Subversion Plugin installed
+* Create a Jenkins Build ClientEnvironmentCreator with a Build Parameter of type String.
+* Add a batch command createEnvironment.bat %1 (%1 stands for the build parameter)
+* Create a Jenkins Build ClientEnvironmentRemove with a Build Parameter of type String.
+* Add a batch command executeEnvironmentCleanup.bat %1 (%1 stands for the build parameter )
+* Jenkins Interface
+![Jenkins Interface](http://1drv.ms/1iQGc08)
+* Queue a Create Environment Build and type the client name.
+![Create Environment](http://1drv.ms/1iQGwfm)
+* Queue a Cleanup Environment Build and type the client name.
+![CleanupEnvironment](http://1drv.ms/1FyKJ0X)
 
 ## Command Prompt Execution:
-`executeEnvironmentCleanup.bat Client1`
+To create a new Environment - `createEnvironment.bat Client1` <br/>
+To tear down an environment - `executeEnvironmentCleanup.bat Client1`
