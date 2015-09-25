@@ -1,4 +1,4 @@
-# CREDITS:
+## Credits:
 This would not have been possible without the following reference:
 http://www.troyhunt.com/2015/01/automating-web-hosting-creation-in.html
 
