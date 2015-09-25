@@ -50,7 +50,7 @@ http://www.troyhunt.com/2015/01/automating-web-hosting-creation-in.html
 * Jenkins Interface
 ![Jenkins Interface](http://1drv.ms/1iQGc08)
 * Queue a Create Environment Build and type the client name.
-<iframe src="https://onedrive.live.com/embed?cid=C4EB7E169C7F7E01&resid=C4EB7E169C7F7E01%211176&authkey=AJ-Xzh2hmnKelHA" width="320" height="104" frameborder="0" scrolling="no"></iframe>
+![Create Environment](https://onedrive.live.com/redir?resid=C4EB7E169C7F7E01!1176&authkey=!APWEIpl_Kh60Yus&v=3&ithint=photo%2cPNG)
 * Queue a Cleanup Environment Build and type the client name.
 ![CleanupEnvironment](http://1drv.ms/1FyKJ0X)
 
