@@ -1,7 +1,12 @@
+# CREDITS:
+This would not have been possible without the following reference:
+http://www.troyhunt.com/2015/01/automating-web-hosting-creation-in.html
+
 ## Prerequisites:
-* MSBuild.Community.Tasks.Targets
-* MSBuild.ExtensionPack.tasks
-* Subversion or Tortoise SVN (optional)
+* [MSBuild.Community.Tasks.Targets](https://github.com/loresoft/msbuildtasks/releases)
+* [MSBuild.ExtensionPack.tasks](http://mikefourie.github.io/MSBuildExtensionPack/)
+* Subversion or Tortoise SVN (required if you plan to use my Build Script)
+* [Azure Powershell Installation](https://azure.microsoft.com/en-gb/documentation/articles/powershell-install-configure/)
 
 ## Components:
 0. Web Server with Jenkins Configured (optional if your Sales Team is a Command Line Guru)
@@ -16,14 +21,26 @@
   5. Push the package to the Azure Web App.
 5. Batch File to be invoked from Jenkins (or command line).
 
-## Setup:
+## Web Application Setup:
 1. Create a Folder on your Machine - Default folder location is C:\Projects\AzurePublishWebsite
 2. Create a Web Application Project using Visual Studio - AzurePublishWebsite
 3. Edit the web.config file to include the following App Settings:
 
-`  <appSettings>
-    <add key="ClientName" value="Client 1"/>
-    <add key="DBName" value="DBNAME"/>
-  </appSettings>
-`
-4. 
+`  
+    <appSettings>
+        <add key="ClientName" value="Client 1"/>
+        <add key="DBName" value="DBNAME"/>
+    </appSettings>
+` <br/>
+
+##  SQL Script Setup
+1. Create a folder dbscripts in your AzureWebSite Web App Project created in Web Application Setup.
+2. Drop dbscript1.sql file from the Repository into the folder.
+
+## Jenkins Setup
+Follow the instructions at Jenkins-ci.org.
+You will need Subversion Plugin installed
+Create a Jenkins Build with a String Parameter.
+
+## Command Prompt Execution:
+`executeEnvironmentCleanup.bat Client1`
