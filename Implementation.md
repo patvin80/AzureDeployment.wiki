@@ -48,11 +48,11 @@ http://www.troyhunt.com/2015/01/automating-web-hosting-creation-in.html
 * Create a Jenkins Build ClientEnvironmentRemove with a Build Parameter of type String.
 * Add a batch command executeEnvironmentCleanup.bat %1 (%1 stands for the build parameter )
 * Jenkins Interface
-![Jenkins Interface](http://1drv.ms/1iQGc08)
+![Jenkins Interface](http://amoghconsultants.com/Jenkins%20Interface.PNG)
 * Queue a Create Environment Build and type the client name.
-![Create Environment](https://onedrive.live.com/redir?resid=C4EB7E169C7F7E01!1176&authkey=!APWEIpl_Kh60Yus&v=3&ithint=photo%2cPNG)
+![Create Environment](http://amoghconsultants.com/CreateEnvironment.PNG)
 * Queue a Cleanup Environment Build and type the client name.
-![CleanupEnvironment](http://1drv.ms/1FyKJ0X)
+![CleanupEnvironment](http://amoghconsultants.com/CleanupEnvironment.PNG)
 
 ## Command Prompt Execution:
 To create a new Environment - `createEnvironment.bat Client1` <br/>
